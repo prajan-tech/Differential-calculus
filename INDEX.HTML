@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Differential Calculus</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6ff;
+    color: #222;
+}
+
+header {
+    background: #101c3b;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #60d5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60d5ff;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101c3b, #324f91);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #60d5ff;
+    color: #101c3b;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+section h2 {
+    text-align: center;
+    color: #172b57;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #3158a5;
+    margin-bottom: 15px;
+}
+
+.formula {
+    background: #e5f5ff;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 19px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.calculator {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    background: #244b9b;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #142c62;
+}
+
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e5f5ff;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #163a7c;
+}
+
+.quiz {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.quiz button {
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #101c3b;
+    color: white;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>∫ MathWorld</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#concepts">Concepts</a>
+        <a href="#formulas">Formulas</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Differential Calculus</h1>
+    <p>
+        Discover the mathematics of change and motion.
+        <br>
+        Learn derivatives, formulas and real-world applications.
+    </p>
+    <a href="#concepts" class="btn">Start Learning</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Differential Calculus</h2>
+    <p>
+        Differential Calculus is an important branch of mathematics
+        that studies how quantities change. It mainly focuses on
+        derivatives, which help us understand the rate of change
+        of a function.
+    </p>
+    <br>
+    <p>
+        It is widely used in engineering, physics, economics,
+        computer science and many other fields.
+    </p>
+</section>
+
+<!-- CONCEPTS -->
+<section id="concepts">
+    <h2>Basic Concepts</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>1. Limits</h3>
+            <p>
+                A limit describes the value that a function
+                approaches as its input gets closer to a
+                particular number.
+            </p>
+            <div class="formula">
+                lim f(x) = L
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>2. Derivatives</h3>
+            <p>
+                A derivative represents the instantaneous
+                rate of change of a function.
+            </p>
+            <div class="formula">
+                f'(x) = dy/dx
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>3. Differentiation</h3>
+            <p>
+                Differentiation is the process of finding
+                the derivative of a mathematical function.
+            </p>
+            <div class="formula">
+                d/dx (xⁿ) = nxⁿ⁻¹
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FORMULAS -->
+<section id="formulas">
+    <h2>Important Formulas</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Power Rule</h3>
+            <div class="formula">d/dx (xⁿ) = nxⁿ⁻¹</div>
+        </div>
+
+        <div class="card">
+            <h3>Constant Rule</h3>
+            <div class="formula">d/dx (c) = 0</div>
+        </div>
+
+        <div class="card">
+            <h3>Sum Rule</h3>
+            <div class="formula">(u + v)' = u' + v'</div>
+        </div>
+
+        <div class="card">
+            <h3>Product Rule</h3>
+            <div class="formula">(uv)' = uv' + vu'</div>
+        </div>
+
+        <div class="card">
+            <h3>Quotient Rule</h3>
+            <div class="formula">(u/v)' = (vu' - uv')/v²</div>
+        </div>
+
+        <div class="card">
+            <h3>Trigonometric Rule</h3>
+            <div class="formula">d/dx(sin x) = cos x</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXAMPLES -->
+<section id="examples">
+    <h2>Solved Examples</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Example 1</h3>
+            <p>Differentiate:</p>
+            <div class="formula">y = x³</div>
+            <p>Using power rule:</p>
+            <div class="formula">dy/dx = 3x²</div>
+        </div>
+
+        <div class="card">
+            <h3>Example 2</h3>
+            <p>Differentiate:</p>
+            <div class="formula">y = 5x²</div>
+            <p>Using power rule:</p>
+            <div class="formula">dy/dx = 10x</div>
+        </div>
+
+        <div class="card">
+            <h3>Example 3</h3>
+            <p>Differentiate:</p>
+            <div class="formula">y = 4x³ + 2x</div>
+            <p>Answer:</p>
+            <div class="formula">dy/dx = 12x² + 2</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator">
+    <h2>Derivative Calculator</h2>
+
+    <div class="calculator">
+        <p>Enter a polynomial function.</p>
+        <p>Example: 3x^2+5x+2</p>
+
+        <input
+            type="text"
+            id="functionInput"
+            placeholder="Enter function, e.g. 3x^2+5x+2">
+
+        <button onclick="calculateDerivative()">
+            Calculate Derivative
+        </button>
+
+        <div id="result">
+            Your answer will appear here.
+        </div>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+    <h2>Test Your Knowledge</h2>
+
+    <div class="quiz">
+        <h3>What is the derivative of x²?</h3>
+
+        <p>
+            <input type="radio" name="answer" value="a" style="width:auto">
+            2x
+        </p>
+
+        <p>
+            <input type="radio" name="answer" value="b" style="width:auto">
+            x
+        </p>
+
+        <p>
+            <input type="radio" name="answer" value="c" style="width:auto">
+            x³
+        </p>
+
+        <button onclick="checkAnswer()">Submit Answer</button>
+
+        <p id="quizResult"></p>
+    </div>
+</section>
+
+<footer>
+    <h3>MathWorld - Differential Calculus</h3>
+    <p>Learn Mathematics | Understand Concepts | Explore Applications</p>
+    <p>© 2026 MathWorld. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// Polynomial derivative calculator
+function calculateDerivative() {
+
+    let expression =
+        document.getElementById("functionInput").value
+        .replace(/\s/g, "")
+        .toLowerCase();
+
+    let result = document.getElementById("result");
+
+    if (!expression ||
+        !/^[0-9xX+\-^.*]+$/.test(expression)) {
+        result.innerHTML = "Please enter a valid polynomial.";
+        return;
+    }
+
+    let terms = expression.match(/[+-]?[^+-]+/g);
+
+    if (!terms) {
+        result.innerHTML = "Invalid expression.";
+        return;
+    }
+
+    let answers = [];
+
+    for (let term of terms) {
+
+        let match = term.match(
+            /^([+-]?)(\d*\.?\d*)?(\*?x)?(?:\^([+-]?\d+))?$/
+        );
+
+        if (!match) {
+            result.innerHTML =
+                "Use polynomial terms like 3x^2+5x+2.";
+            return;
+        }
+
+        let sign = match[1] === "-" ? -1 : 1;
+        let coefficient = match[2] || "";
+        let hasX = Boolean(match[3]);
+        let power = hasX ?
+            (match[4] === undefined ? 1 : Number(match[4])) : 0;
+
+        let number = coefficient === "" ?
+            (hasX ? 1 : NaN) : Number(coefficient);
+
+        if (!Number.isFinite(number) ||
+            !Number.isFinite(power)) {
+            result.innerHTML = "Invalid polynomial.";
+            return;
+        }
+
+        let newCoefficient = sign * number * power;
+        let newPower = power - 1;
+
+        if (newCoefficient === 0) continue;
+
+        let coefficientText =
+            newCoefficient < 0 ? "-" : "+";
+
+        let absCoefficient = Math.abs(newCoefficient);
+
+        if (newPower === 0) {
+            answers.push(
+                (answers.length === 0 && newCoefficient > 0
+                    ? "" : coefficientText) + absCoefficient
+            );
+        } else {
+            let coefficientPart =
+                absCoefficient === 1 ? "" : absCoefficient;
+
+            let variablePart =
+                newPower === 1 ? "x" : "x^" + newPower;
+
+            answers.push(
+                (answers.length === 0 && newCoefficient > 0
+                    ? "" : coefficientText) +
+                coefficientPart + variablePart
+            );
+        }
+    }
+
+    result.innerHTML =
+        "Derivative = " +
+        (answers.length ? answers.join("").replace(/^\+/, "") : "0");
+}
+
+// Quiz
+function checkAnswer() {
+
+    let answer =
+        document.querySelector(
+            'input[name="answer"]:checked'
+        );
+
+    let output =
+        document.getElementById("quizResult");
+
+    if (!answer) {
+        output.innerHTML = "Please select an answer.";
+    } else if (answer.value === "a") {
+        output.innerHTML =
+            "Correct! The derivative of x² is 2x.";
+        output.style.color = "green";
+    } else {
+        output.innerHTML =
+            "Incorrect. Try again!";
+        output.style.color = "red";
+    }
+}
+
+</script>
+
+</body>
+</html>
